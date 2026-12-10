@@ -1,6 +1,6 @@
 # POS Minimart
 
-Aplikasi Point of Sale (POS) Minimart berbasis PHP Native dan MySQL/MariaDB. Repository ini menggunakan source code versi setelah perubahan yang diberikan. Source code aplikasi dipertahankan apa adanya; dokumentasi ini menjelaskan perubahan tampilan dan antarmuka yang terlihat dari perbandingan dengan arsip versi sebelumnya.
+Aplikasi Point of Sale (POS) Minimart berbasis PHP Native dan MySQL/MariaDB. Dokumentasi ini menjelaskan perubahan tampilan dan antarmuka yang terlihat dari perbandingan dengan arsip versi sebelumnya.
 
 ## Tentang Perubahan
 
