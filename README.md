@@ -72,4 +72,4 @@ pos_minimart/
 
 ## Catatan
 
-Dokumentasi ini menjelaskan perbedaan source code sebelum dan sesudah perubahan berdasarkan dua file ZIP yang diberikan. Tidak ada hasil pengujian PASS/FAIL yang diklaim dalam README ini. Source code aplikasi tidak diubah saat penyusunan dokumentasi.
+Dokumentasi ini menjelaskan perbedaan source code sebelum dan sesudah perubahan berdasarkan file ZIP yang diberikan dosen. 
